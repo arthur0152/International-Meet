@@ -1,0 +1,21 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.db
+*.sqlite
+*.sqlite3
+*_before_*.py
+*_before_*.jsx
+
+# Exclude backup and temporary source files
+*_backup.*
+*backup*
+*.backup
+*_before_*
+frontend/src/Login.jsx.txt
