@@ -45,7 +45,7 @@ function ForgotPassword() {
 
       setCodeSent(true)
       setMessage(
-        'If the account exists, a reset code has been generated. In this local development version, check the backend terminal.'
+        'If the account exists, a password reset code has been sent to its registered email address. Please check your inbox.'
       )
     } catch (err) {
       setError(err.message || 'Unable to connect to the server.')
